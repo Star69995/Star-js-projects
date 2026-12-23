@@ -348,6 +348,7 @@ function buildProjectCard(project) {
         descToggle.className = 'project-desc-toggle';
         descToggle.textContent = 'ⓘ';
         descToggle.title = 'הצג תיאור';
+        descToggle.setAttribute('aria-label', 'הצג תיאור');
         descToggle.setAttribute('aria-expanded', 'false');
         info.appendChild(descToggle);
 
